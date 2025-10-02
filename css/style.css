@@ -1,0 +1,129 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+    background-color: #2c3e50;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+header .nav-link {
+    color: white;
+    font-weight: 500;
+}
+
+header .nav-link:hover {
+    color: #3498db;
+}
+
+header .nav-link.active {
+    color: #3498db;
+}
+
+
+article {
+    min-height: 70vh;
+    padding: 30px 0;
+}
+
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #34495e;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+
+p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/
+.card {
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    color: #2c3e50;
+    font-size: 1.3rem;
+}
+
+.card-subtitle {
+    font-size: 0.9rem;
+}
+
+.card-text {
+    color: #666;
+    margin: 15px 0;
+}
+
+.card-link {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.card-link:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+
+.table {
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: #343a40;
+    color: white;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+footer p {
+    color: white;
+    margin: 0;
+}
+
+
+.row {
+    margin-bottom: 20px;
+}
